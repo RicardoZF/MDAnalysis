@@ -1,0 +1,5 @@
+example_2/
+.idea/
+.DS_Store
+.vscode/
+**/__pycache__/
